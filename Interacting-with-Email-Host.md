@@ -8,6 +8,8 @@ To request message information from the host page, use chrome.tabs.executeScript
 
     chrome.tabs.executeScript({code: "getMessages()"});
 
+(More information on chrome.tabs: https://developer.chrome.com/extensions/tabs)
+
 ### Handling the response
 The content script will send a response message back to the main extension.  The response object will take the following form:
 
