@@ -13,13 +13,15 @@ To request message information from the host page, use chrome.tabs.executeScript
 ### Handling the response
 The content script will send a response message back to the main extension.  The response object will take the following form:
 
-    {type:"get_message", messageBody:"", recipients:["", ""]}
+    {type:"get_message", messageBody:"", recipients:["", ""], ID:""}
 
 **type: "get_message"** String: Indicates that this object contains information on email messages
 
 **messageBody: ""** String: Contains the body of the message
 
 **recipients: ["", ""]** Array of Strings: All intended recipients of this message
+
+**ID: ""** String: The unique ID identifying this message
 
 ***
 
@@ -43,3 +45,23 @@ Example:
 
 ## Sending message information
 
+Message information will be sent to the page in the same object format as it was received.
+
+    {type:"post_message", messageBody:"", recipients:["", ""], ID:""}
+
+**type: "post_message"** String: Indicates that this object contains information to post to a message
+
+**messageBody: ""** String: Contains the body of the message
+
+**recipients: ["", ""]** Array of Strings: All intended recipients of this message
+
+**ID: ""** String: The unique ID identifying this message
+
+Use chrome.tabs.query() to retrieve the active tab in the current window.  The callback function takes one argument: An array containing tabs which match the query.  Use index 0 to get the tab.
+
+Use chrome.tabs.sendMessage(tabID, message) to send the message to the tab:
+
+    chrome.tabs.query({active:true, currentWindow:true}, function(tabs)
+    {
+        chrome.tabs.sendMessage(tabs[0].id, {type:"post_message", messageBody:"", recipients:["",""], ID:""});
+    });
