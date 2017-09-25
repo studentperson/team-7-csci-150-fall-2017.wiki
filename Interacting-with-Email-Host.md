@@ -27,7 +27,6 @@ The response should be handled using **chrome.runtime.onMessage.addListener(func
 
 (More information on chrome.runtime: https://developer.chrome.com/apps/runtime)
 
-***
 
 Example:
 
