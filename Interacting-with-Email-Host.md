@@ -3,10 +3,10 @@ The procedure for requesting information from and sending information to an emai
 
 ## Retrieving message information
 
-### Make the request
+### Making a request via a context menu item
 To request message information from the host page, use chrome.tabs.executeScript() as follows:
 
-    chrome.tabs.executeScript({code: "getMessages()"});
+    chrome.tabs.executeScript({code: "context_retrieveMessage()"});
 
 (More information on chrome.tabs: https://developer.chrome.com/extensions/tabs)
 
