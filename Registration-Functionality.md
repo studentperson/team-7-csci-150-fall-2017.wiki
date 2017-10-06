@@ -15,6 +15,12 @@ The popup page and its elements can be accessed from background.js using:
     var popup = getPopup();
     popup.getElementById('someElement');
 
+HTML Elements:
+
+    Username: id="usrname" call using document.getElementById("usrname").value (to get string)
+    Password: id="password" call using document.getElementById("password").value (to get string)
+    
+
 ## Step 1
 ### Description:
 A form should accept three inputs: email, password, and confirm password.  Popup.js will check to ensure the email is valid and that the passwords match.
