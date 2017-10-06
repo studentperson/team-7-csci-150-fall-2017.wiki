@@ -35,7 +35,14 @@ popup.js : reg_throwError() (Email unavailable)
 
 ## Step 3
 ### Description:
-Background.js will generate a public/private keypair, then encrypt the private key with the password.  The private and public key will be stored on disk.
+Background.js will generate a public/private keypair, then encrypt the private key with the password.  The private and public key will be stored on disk.  Store the keys using localStorage.setItem(name, value).
+
+The names of the items to be stored are:
+
+username + '_privkey'
+
+username + '_pubkey'
+
 ### Functions:
 background.js : reg_generateKeys() - Starts the process of key generation/storage.  Called by step 2 (and step 4 if test fails)
 ### On Complete:
