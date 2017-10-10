@@ -144,3 +144,18 @@ systemctl enable keyserver
 
 systemctl start keyserver
 ```
+
+Working with Keyserver
+---
+Decoding _Quoted Printable_:
+```
+import email, sys
+
+with open(sys.argv[1]) as f:
+        m = email.message_from_string(f.read())
+        if m.is_multipart():
+                for p in m.get_payload():
+                        print(p.get_payload(decode = True).decode('utf8'))
+        else:
+                print(m.get_payload(decode = True).decode('utf8'))
+```
