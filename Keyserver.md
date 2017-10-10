@@ -147,6 +147,12 @@ systemctl start keyserver
 
 Working with Keyserver
 ---
+The verification email that is sent to the user is encrypted by the keyserver with the user's public key.
+You can decrypt the key with a utility like GPG, but the resulting text is still encoded in a format called _Quoted Printable_.
+You can put that output into this [website](http://www.webatic.com/run/convert/qp.php) to decode the output to properly access the verification link.
+From the addon's standpoint, we can decode the verification link with this code.
+Make sure to preserve line breaks with either solution to decode.
+
 Decoding _Quoted Printable_:
 ```javascript
 import email, sys
