@@ -148,7 +148,7 @@ systemctl start keyserver
 Working with Keyserver
 ---
 Decoding _Quoted Printable_:
-```
+```javascript
 import email, sys
 
 with open(sys.argv[1]) as f:
