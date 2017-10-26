@@ -17,13 +17,25 @@
 ## Purpose
 
 ## Scope
+"Cryptoid Mail" is a Chrome extension which provides email encryption functionality.  Features include public/private keypair generation, uploading public keys to a keyserver, automatic lookup of public keys for email recipients, and automatic message encryption/decryption.
+
+The software will require a JavaScript code base with an implementation of OpenPGP encryption.  Private keys must be stored on the user's local machine, which will require access to the local disk.  In addition, a keyserver must be in place to accept public key uploads and lookups.  User authentication can be achieved on the local machine, by encrypting the on-disk private key with a passphrase.  The passphrase itself does not need to be stored on disk.
 
 ## Definitions, acronyms, and abbreviations
-
+User: A person who interacts with the Chrome extension
+Keyserver: A server which accepts public key uploads and key lookup queries
+OpenPGP: An open-source email encryption standard
+OpenPGPJS: A JavaScript implementation of OpenPGP
+DESC: Description
+RAT: Rationale
+DEP: Dependency
 
 # Overall description
 
 ## Product perspective
+The software consists of two major components: The Chrome extension and the keyserver.  The Chrome extension is downloaded from the Chrome Web Store onto the user's machine.  The keyserver is set up prior to product launch and will be accessible to all users of the application.
+
+Most software functionality will be implemented on the user's machine within the Chrome extension's JavaScript files.
 
 ## Product functions
 
