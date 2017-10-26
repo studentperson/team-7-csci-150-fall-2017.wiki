@@ -31,8 +31,13 @@ RAT: Rationale
 DEP: Dependency
 
 # Overall description
+<div style="float:right;">
+<img src="https://lh5.googleusercontent.com/fFgjKPUaRdbRMw3jMcYRdnWaothpFomqWQkleE01VtHOeIy7qcPVoI1fjqOyr4e6C5xIafKKm-2U4LI=w1366-h613"/>
+Figure 1: Block Diagram
+</div>
 
 ## Product perspective
+
 The software consists of two major components: The Chrome extension and the keyserver.  The Chrome extension is downloaded from the Chrome Web Store onto the user's machine.  The keyserver is set up prior to product launch and will be accessible to all users of the application.
 
 Most software functionality will be implemented on the user's machine within the Chrome extension's JavaScript files.
