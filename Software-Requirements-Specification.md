@@ -33,6 +33,8 @@ DEP: Dependency
 # Overall description
 <div style="float:right;">
 <img src="https://lh5.googleusercontent.com/fFgjKPUaRdbRMw3jMcYRdnWaothpFomqWQkleE01VtHOeIy7qcPVoI1fjqOyr4e6C5xIafKKm-2U4LI=w1366-h613"/>
+<br>
+<br>
 Figure 1: Block Diagram
 </div>
 
