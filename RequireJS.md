@@ -12,6 +12,6 @@ In include.js, external javascript can be referenced as follows:
 
     require(['external'], function(obj) {
         obj.foo();
-        });
+    });
 
 This code creates an object called **obj**, which calls the function **foo**, which is part of "external.js".  (Note that the file extension is implied, and the path is relative to "require.js")
