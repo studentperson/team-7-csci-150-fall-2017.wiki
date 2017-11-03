@@ -21,3 +21,7 @@ Saves the public key to localStorage
 
 ## savePrivate(key)
 Saves the private key to localStorage
+
+## loadPage(pageID)
+Loads page depending on the pageID that was passed (use the form id that is in the HTML)
+if not logged in it will bring to the log in screen, if passed empty string it goes to the main menu
