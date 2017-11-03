@@ -1,6 +1,6 @@
 # User Module Definition
 
-## registerUser(email, pword)
+## registerUser(email, pword) : Boolean
 Check email availability (Keyserver)
 
 Generate keys (openpgp)
@@ -11,10 +11,14 @@ Upload public key (Keyserver)
 
 Wait for verification
 
+Returns: true if registration was successful, false if not
+
 ## loginUser(email, pword)
 Load public key from localStorage
 
 Load and decrypt private key from localStorage (openpgp)
+
+Returns: true if login was successful, false if not
 
 ## savePublic(key)
 Saves the public key to localStorage
