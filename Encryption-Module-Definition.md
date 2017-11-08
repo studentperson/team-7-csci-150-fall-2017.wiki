@@ -8,8 +8,6 @@ Return Object: {pubkey:String, privkey:String}
 
 pubkey and privkey are ASCII-armored versions of the generated keys
 
-(key.readPublicKeyArmored(), key.readPrivateKeyArmored())
-
 ## encryptMessage(message, privkey, recipient) : String
 
 Invokes the cache to retrieve the recipient's public key, if available. (Cache)
@@ -29,3 +27,9 @@ If not, invokes the keyserver to retrieve the recipient's public key. (Keyserver
 Invokes openpgp to decrypt the message using both the user's private key and the sender's public key. (openpgp)
 
 Returns: The decrypted message
+
+## decryptPrivateKey(privkey, pword) : String
+
+Decrypts the given private key block with the given password
+
+Returns the ASCII armored version of the string
