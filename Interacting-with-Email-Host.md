@@ -69,3 +69,11 @@ Use chrome.tabs.sendMessage(tabID, message) to send the message to the tab:
     {
         chrome.tabs.sendMessage(tabs[0].id, {type:"post_message", ID:"", recipients:["",""], subject:"", messageBody:""});
     });
+
+# Getting the message body (For Keyserver verification)
+From the background page, call getEmail()
+
+    getEmail().then(function(data)
+    {
+        //data is a string representing the message body
+    });
