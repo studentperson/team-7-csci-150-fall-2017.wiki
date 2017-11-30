@@ -1,4 +1,4 @@
-Beginning UI of extension
+Beginning UI of extension encryption functionality
 
 -The public key will be pasted in a text box  
 -The private key will be pasted in a text box (unsure as it will allow over the shoulder viewing)  
