@@ -7,7 +7,6 @@
   - [Product functions](#product-functions)
   - [Apportioning of requirements](#apportioning-of-requirements)
 - [Specific requirements](#specific-requirements)
-- [Prioritization and release plan](#prioritization-and-release-plain)
 
 # Introduction
 
@@ -37,13 +36,13 @@ Most software functionality will be implemented on the user's machine within the
 
 ## Product functions
 
-# Registration
+**Registration**
 Users should be able to create an account using an email address and password.  A keypair will be automatically generated and the public key will be automatically uploaded.  The user will receive a verification email.  After verification the key will be publicly accessible.
 
-# Login
+**Login**
 Users should be able to login to their account using their email and password.  While logged in, emails can be automatically encrypted.
 
-# Logout
+**Logout**
 Users should be able to logout of their account.  While logged out, their private key is protected behind a password encryption.
 
 ## Apportioning of requirements
@@ -188,5 +187,3 @@ ID: RP_decryptMessage
 Desc: Decrypts an incoming message
 
 RAT: To apply the recipient's private key to decrypt an incoming message
-
-# Prioritization and release plan
