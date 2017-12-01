@@ -28,12 +28,6 @@ RAT: Rationale
 DEP: Dependency
 
 # Overall description
-<div style="float:right;">
-<img src="https://lh4.googleusercontent.com/85WcTiimpVD4mV-YH-X6SGo-DZYC5Np9nBquiVRH4PZSnsr9TcAakozkrP4mE_40m2ziNSF8uiN6z0w=w1366-h613"/>
-<br>
-<br>
-Figure 1: Block Diagram
-</div>
 
 ## Product perspective
 
