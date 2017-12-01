@@ -46,6 +46,15 @@ Most software functionality will be implemented on the user's machine within the
 
 ## Product functions
 
+# Registration
+Users should be able to create an account using an email address and password.  A keypair will be automatically generated and the public key will be automatically uploaded.  The user will receive a verification email.  After verification the key will be publicly accessible.
+
+# Login
+Users should be able to login to their account using their email and password.  While logged in, emails can be automatically encrypted.
+
+# Logout
+Users should be able to logout of their account.  While logged out, their private key is protected behind a password encryption.
+
 ## User characteristics
 
 ## Constraints
@@ -54,6 +63,15 @@ Most software functionality will be implemented on the user's machine within the
 
 ## Apportioning of requirements
 
+Andrew Robertson (Lead): User account functionality, email host communication, code consolidation
+
+Andrew Bell: User interface, Popup HTML and Popup JavaScript
+
+Yuvraj Singh: Context menu items and session storage
+
+Cole Burrell: Keyserver implementation/communication, email verification
+
+Norman Mamani: Encryption, decryption, key generation
 
 # Specific requirements
 
