@@ -55,12 +55,6 @@ Users should be able to login to their account using their email and password.  
 # Logout
 Users should be able to logout of their account.  While logged out, their private key is protected behind a password encryption.
 
-## User characteristics
-
-## Constraints
-
-## Assumptions and dependencies
-
 ## Apportioning of requirements
 
 Andrew Robertson (Lead): User account functionality, email host communication, code consolidation
