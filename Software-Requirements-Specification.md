@@ -57,5 +57,133 @@ Most software functionality will be implemented on the user's machine within the
 
 # Specific requirements
 
+**User Class 1 – The New User**
+
+**Functional Requirement 1.1**
+
+ID: NU_download
+
+Title: Download Application
+
+Desc: The Application should be available as a free download from the Chrome Web Store.  Google provides developers with 
+the ability to distribute applications via its storefront.
+
+RAT: For the user to download the application
+
+DEP: None
+
+**Functional Requirement 1.2**
+
+ID: NU_regLocal
+
+Title: Registering on the local machine
+
+Desc: New users should be able to register an account on the local machine.  The username must take the form of a valid email address.  Setting a password is optional.  The password will be used to encrypt the generated private key which is stored on the user’s machine, the password will not be stored on any machine. 
+
+RAT: To allow the user to associate generated keys with some email
+
+DEP: NU_download
+
+**Functional Requirement 1.3**
+
+ID: NU_genKeys
+
+Title: Generating the public/private keypair
+
+Desc: After registering an email address and optional password with the local machine, a public/private keypair will be generated.  This requirement only refers to key generation, not registration or storage of the keys.
+
+RAT: To generate a public/private keypair for the user
+
+DEP: NU_download, NU_regLocal
+
+**Functional Requirement 1.4**
+
+ID: NU_storePrivate
+
+Desc: After generation of the keypair, the application should store the private key in persistent memory on the user’s machine, with encryption with passphrase, if the user specified a passphrase
+
+RAT: To save the user’s private key to the local machine
+
+DEP: NU_download, NU_regLocal, NU_genKeys
+
+**Functional Requirement 1.5**
+
+ID: NU_regPublic
+
+Desc: After saving the private key (the private key should be successfully saved first, to avoid registering a public key which has a lost/corrupted private key.  Generation of a new keypair is easy.  Pulling down a registered public key is near impossible), the public key should be sent to the key server to be registered with the user’s email.  Verification is handled later.
+
+RAT: To register the user’s public key with the keyserver
+
+DEP: NU_download, NU_regLocal, NU_genKeys, NU_storePrivate
+
+**Functional Requirement 1.6**
+
+ID: NU_verPublic
+
+Desc: When the user uploads the public key to the keyserver, the server should send an email to the associated address with a verification link.  The public key is invalid until verified.
+
+RAT: To verify the public key sent to the server belongs to the email address specified
+
+DEP: NU_download, NU_regLocal, NU_genKeys, NU_storePrivate, NU_regPublic
+
+**User Class 2 – Returning User**
+
+**Functional Requirement 2.1**
+
+ID: RE_login
+
+Desc: Allows a user who has already registered to log in to their account and retrieve the private key which is stored on the local machine
+
+RAT: To retrieve and decrypt the private key stored in local memory
+
+DEP: NU_*
+
+**Functional Requirement 2.2**
+
+ID: RE_getPublic
+
+Desc: Gets the pubic key from the keyserver for the recipient or sender of an email
+
+RAT: To get the public key from the keyserver
+
+DEP: NU_*
+
+**User Class 3 - The Sender**
+
+**Functional Requirement 3.1**
+
+ID: SE_getOutgoing
+
+Desc: Gets the outgoing message text from the email host page
+
+RAT: To retrieve the outgoing message text
+
+DEP: NU_*
+
+**Functional Requirement 3.2**
+
+ID: SE_encryptMessage
+
+Desc: Encrypts an outgoing message
+
+RAT: To apply the public key of recipient to encrypt the message
+
+**User Class 4 - The Recipient**
+
+**Functional Requirement 4.1**
+
+ID: RP_getIncoming
+
+Desc: Gets the text of an incoming message
+
+RAT: To get the text from an incoming message in the user's inbox
+
+**Functional Requirement 4.2**
+
+ID: RP_decryptMessage
+
+Desc: Decrypts an incoming message
+
+RAT: To apply the recipient's private key to decrypt an incoming message
 
 # Prioritization and release plan
